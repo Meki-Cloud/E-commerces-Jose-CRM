@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#fafaf8"/>
+      <stop offset="100%" stop-color="#ecece8"/>
+    </radialGradient>
+    <linearGradient id="darkBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e3138"/>
+      <stop offset="50%" stop-color="#181a1f"/>
+      <stop offset="100%" stop-color="#0e0f12"/>
+    </linearGradient>
+    <linearGradient id="silverTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4e6ea"/>
+      <stop offset="50%" stop-color="#b8bcc4"/>
+      <stop offset="100%" stop-color="#8b909a"/>
+    </linearGradient>
+    <radialGradient id="glassLens" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#456d82" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#172030"/>
+      <stop offset="80%" stop-color="#2a1c3d"/>
+      <stop offset="100%" stop-color="#090a0d"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#studioBg)"/>
+  <ellipse cx="400" cy="482" rx="190" ry="22" fill="#141518" opacity="0.14" filter="url(#shadow)"/>
+
+
+  <!-- 3-Axis Gimbal Stabilizer -->
+  <rect x="376" y="310" width="48" height="145" rx="14" fill="url(#darkBody)"/>
+  <path d="M 350 455 L 400 430 L 450 455" fill="none" stroke="#2c2f36" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 400 310 L 400 225 C 400 185, 485 185, 485 225 L 485 265" fill="none" stroke="#252830" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="400" cy="295" r="20" fill="#141518" stroke="#d94e28" stroke-width="4"/>
+  <circle cx="485" cy="245" r="22" fill="#141518" stroke="#525660" stroke-width="4"/>
+  <rect x="345" y="175" width="120" height="24" rx="6" fill="#2c2f36"/>
+  <circle cx="400" cy="350" r="9" fill="#d94e28"/>
+
+</svg>

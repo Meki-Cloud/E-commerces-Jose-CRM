@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#fafaf8"/>
+      <stop offset="100%" stop-color="#ecece8"/>
+    </radialGradient>
+    <linearGradient id="darkBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e3138"/>
+      <stop offset="50%" stop-color="#181a1f"/>
+      <stop offset="100%" stop-color="#0e0f12"/>
+    </linearGradient>
+    <linearGradient id="silverTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4e6ea"/>
+      <stop offset="50%" stop-color="#b8bcc4"/>
+      <stop offset="100%" stop-color="#8b909a"/>
+    </linearGradient>
+    <radialGradient id="glassLens" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#456d82" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#172030"/>
+      <stop offset="80%" stop-color="#2a1c3d"/>
+      <stop offset="100%" stop-color="#090a0d"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#studioBg)"/>
+  <ellipse cx="400" cy="482" rx="190" ry="22" fill="#141518" opacity="0.14" filter="url(#shadow)"/>
+
+
+  <!-- Main Body -->
+  <rect x="195" y="192" width="410" height="245" rx="20" fill="url(#darkBody)"/>
+  
+  <!-- Ergonomic Grip -->
+  <rect x="188" y="204" width="78" height="231" rx="18" fill="#14161b"/>
+  <!-- EVF Hump -->
+  <rect x="334" y="148" width="132" height="52" rx="14" fill="url(#darkBody)"/>
+  <rect x="360" y="138" width="80" height="12" rx="3" fill="#6b707a"/>
+  <!-- Top Control Dials -->
+  <rect x="235" y="176" width="44" height="16" rx="4" fill="#2c2f36"/>
+  <rect x="520" y="174" width="48" height="18" rx="4" fill="#2c2f36"/>
+  <circle cx="222" cy="214" r="9" fill="#c94a29"/>
+  <!-- Lens Mount & Attached Prime -->
+  <circle cx="415" cy="326" r="102" fill="#111317" stroke="#424650" stroke-width="5"/>
+  <circle cx="415" cy="326" r="88" fill="#1c1f26" stroke="#c94a29" stroke-width="3.5"/>
+  <circle cx="415" cy="326" r="64" fill="url(#glassLens)"/>
+  <ellipse cx="392" cy="302" rx="24" ry="9" fill="#7be0c3" opacity="0.35" transform="rotate(-18 392 302)"/>
+  <ellipse cx="438" cy="348" rx="12" ry="5" fill="#e082b4" opacity="0.3"/>
+
+</svg>
